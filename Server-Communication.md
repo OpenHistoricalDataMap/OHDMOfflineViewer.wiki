@@ -1,14 +1,20 @@
 ## In General
-The Package `ServerCommunication`contains all Classens wich directly communicates with the the [Server](https://github.com/OpenHistoricalDataMap/DowloadWebService)
+The Package `ServerCommunication` contains all Classens wich directly communicates with the the Server
 
 ## FtpClient
 Wraps the Apache [FTPClient](https://commons.apache.org/proper/commons-net/apidocs/org/apache/commons/net/ftp/FTPClient.html) to our needs.
-### Provides the methods  
-* `connect()` which connects to the server defined in Variables
-* `closeConnection` which logout and disconects from the server
-* `getDirList(String path)`which returns an array `FTPFile[]` which contains all directories.
-you can leave path ass an empty string ("") if you want the server to read from the standard directory
-or you can choose a specific directory by setting path to "/namOfYourDir"
+
+### Methods 
+
+| Name | Returns | Parameters | Description |  |
+|-|-|-|-|-|
+| connect() | 0 = success 1 = Server refused connection 2 = SocketException 3 = IOException |  | connects to the server sepecified in `Variables` |  |
+| isConnected() | `true` = connected `false` = not connected |  | returns if the instannce is connected |  |
+| closeConnection() | void |  | closes the connection  |  |
+| getDirList(String path) | `FTPFile[]` which contains all directories in ``path``  | the path | Retrieves all directories in `path` from the FTPServer |  |
+| getFileList(String path) | `FTPFile[]` which contains all files in ``path`` | the pah | Retrieves all files in `path` from the FTPServer |  |
+| getAllFilesList(String path) | `FTPFile[]` which contains all files in ``path`` | the path | Retrieves all files in `path` and includes files from sub dirs  |  |
+| downloadFile(String remoteFileName, String downloadPath) |  `true` = success `false` = not successfull |`remoteFileName` = the name of the file to be downloaded, `downloadPath` = the directory path | downloads a file from the FTPServer and writes it to the device local storage | 
 
 ## FtpTaskDirListing
 Lists directories hosted on FTP Remote Server.
