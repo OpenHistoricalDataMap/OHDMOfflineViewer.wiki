@@ -1,8 +1,8 @@
-## Prefed way: Deploy pre-compiled project
+## Prefered way: Deploy pre-compiled project
 1. Download the [latest version](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Download) of the app.
 2. 
 
-## If you want to contribute to the project or just want to look into the code
+## Create project from sources
 1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```
 2. [Install Android Studio](https://developer.android.com/sdk/index.html).
 3. Import the project. Open Android Studio, click `Open an existing Android
