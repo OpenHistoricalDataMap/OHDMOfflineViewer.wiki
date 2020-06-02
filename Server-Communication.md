@@ -17,7 +17,17 @@ Wraps the Apache [FTPClient](https://commons.apache.org/proper/commons-net/apido
 | downloadFile(String remoteFileName, String downloadPath) |  `true` = success `false` = not successfull |`remoteFileName` = the name of the file to be downloaded, `downloadPath` = the directory path | downloads a file from the FTPServer and writes it to the device local storage | 
 
 ## FtpTaskDirListing
-Lists directories hosted on FTP Remote Server.
+Lists directories hosted on the remote FTPServer.</br>
+Extends    : AsyncTask<Void,Void,String></br>
+See also   : FtpClient.getDirList</br>
+
+### Methods 
+
+| Name | Returns | Parameters | Description | Notes |
+|-|-|-|-|-|
+| FtpTaskDirListing(Context,String, AsyncResponse) | |context, the path, a implementation of `AsyncResponse` wich will be executed onPreExecute() |  | Constructor |
+| doInBackground(Void... params) | String null |  |Initializes an instance of `FtpClient()` and uses its getDirList() method to retreive the directories in `path`|  |
+| onPostExecute(String result) | void |  | if there where any data to retrieve = executest `asycRespons.getRemoteDirectories()` |  |
 
 ## FtpTaskFileListing
 Lists files hosted on FTP Remote Server
