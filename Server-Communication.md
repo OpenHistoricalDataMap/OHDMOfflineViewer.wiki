@@ -60,9 +60,9 @@ Contains all needed information about the Server such as IP address, ports and (
 You need to chane the in case you host your own Server on a different location.
 
 ## AsyncResponse
-Lists files hosted on the remote FTPServer.</br>
-Extends    : AsyncTask<RemoteFile, Integer, Long>
-Used in   : FtpTaskFileListing; FtpTaskDirListing</br>
+An intervace with two methods, which needs to be implemented when using the FtpListings.
+The implemented code will be executed in their `.onPostExecute()` method.
+This allows to handle the outcome of the AsyncTasks very flexible.
 
 ### Methods 
 
