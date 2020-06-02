@@ -1,5 +1,5 @@
 ## Prefered way: Deploy pre-compiled project
-1. Download the [latest version](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/releases) of the app.
+1. Download the [stable version](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/releases) of the app.
 2. 
 
 ## Create project from sources
