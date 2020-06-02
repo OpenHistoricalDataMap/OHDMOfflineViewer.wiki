@@ -5,8 +5,8 @@ Maps can either be your own .map files or maps from the OHDM database.
 It also should be possible to request maps from every date and location which are not available via download at the given time.  
 
 ## Reaching the goals
-We used (mapsforge's)[https://github.com/mapsforge/mapsforge] MapView and its file format `.map` to render and display the maps.</br>
-We created a (web service)[https://github.com/OpenHistoricalDataMap/DowloadWebService] and used FTP adn HTTP for the download and request functionalities.
+We used [mapsforge's](https://github.com/mapsforge/mapsforge) MapView and its file format `.map` to render and display the maps.</br>
+We created a [web service](https://github.com/OpenHistoricalDataMap/DowloadWebService) and used FTP adn HTTP for the download and request functionalities.
 
 ## Index 
 ### Getting Started: <br/>
