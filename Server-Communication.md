@@ -58,3 +58,15 @@ See also   : FtpClient.downloadFile</br>
 ## Variables
 Contains all needed information about the Server such as IP address, ports and (ftp) user ingerdients.
 You need to chane the in case you host your own Server on a different location.
+
+## AsyncResponse
+Lists files hosted on the remote FTPServer.</br>
+Extends    : AsyncTask<RemoteFile, Integer, Long>
+Used in   : FtpTaskFileListing; FtpTaskDirListing</br>
+
+### Methods 
+
+| Name | Returns | Parameters | Description | Notes |
+|-|-|-|-|-|
+| getOhdmFiles(Context,ArrayList<RemoteFile> remoteFiles) | void |list of the retrieved `RemoteFile` |  | Needs to be implemented when using `FtpTaskFileListing` |
+| getRemoteDirectories(ArrayList<RemoteDirectory> remoteDirectories) | void | list of the retrieved `RemkoteDirectory`| |Needs to be implemented when using `FtpTaskDirListing`|
