@@ -1,6 +1,8 @@
 ## Prefered way: Deploy pre-compiled project
 1. Download the [stable version](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/releases) of the app.
-2. 
+2. Move the `.apk` to the local storage of your device
+3. Allow installation from unknown sources in your device settings
+4. Install the `.apk` on your device by clicking on it
 
 ## Create project from sources
 1. ```git clone https://github.com/OpenHistoricalDataMap/OfflineViewer.git```
