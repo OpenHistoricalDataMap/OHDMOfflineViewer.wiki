@@ -1,5 +1,5 @@
 ## If you just want to download and use the app on your smartphone or tablet
-1. Download the (latest version)[] of the app.
+1. Download the (latest version)[https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Download] of the app.
 2. 
 
 ## If you want to contribute to the project or just want to look into the code
