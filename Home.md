@@ -15,4 +15,4 @@ We created a [web service](https://github.com/OpenHistoricalDataMap/DowloadWebSe
 ### Documentation: <br/>
 * [ServerCommunication](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
 * [Map dowload framents](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
-* [FileStructure](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/FileStructure)
+* [FileStructure](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/File-Structure)
