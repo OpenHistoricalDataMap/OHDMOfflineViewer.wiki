@@ -9,4 +9,5 @@ To avoid caching dozens of different zoom layers, vector tiles are being used. T
 
 ### Documentation: <br/>
 [Server Connection](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
+[Map Dowload Framents](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
 
