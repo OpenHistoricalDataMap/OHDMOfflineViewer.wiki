@@ -1,6 +1,7 @@
 ## Goal of this project
-The goal of this repository is to render [Open Street Maps](https://www.openstreetmap.de/), without the need of a network connection. </br>
-This maps can either be your own .map files or maps from the OHDM databse.
+The goal of this repository is to render data from Open Historical Data Map. OHDM has its own data base structure but can provide data for a given spatial temporal context - in other words: a date an a region. Those data can be produced in the OSM XML format which is well known from [Open Street Maps](https://www.openstreetmap.de/). This viewer is an offline viewer. Map data are stored and rendered on the phone which makes apps independent from an actual network connection.</br>
+
+Maps can either be your own .map files or maps from the OHDM database.
 It also should be possible to request maps from every date and location which are not available via download at the given time.  
 
 ## Reaching the goals
