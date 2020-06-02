@@ -10,7 +10,7 @@ We created a (web service)[https://github.com/OpenHistoricalDataMap/DowloadWebSe
 
 ## Index 
 ### Getting Started: <br/>
-[Getting Started](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Getting-Started)
+[Deployment and Installation]https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Deployment-and-Installation)
 
 ### Documentation: <br/>
 * [Server Connection](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
