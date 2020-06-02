@@ -30,10 +30,30 @@ See also   : FtpClient.getDirList</br>
 | onPostExecute(String result) | void |  | if there where any data to retrieve = executest `asycRespons.getRemoteDirectories()` |  |
 
 ## FtpTaskFileListing
-Lists files hosted on FTP Remote Server
+Lists files hosted on the remote FTPServer.</br>
+Extends    : AsyncTask<Void,Void,String></br>
+See also   : FtpClient.getFileList</br>
+
+### Methods 
+
+| Name | Returns | Parameters | Description | Notes |
+|-|-|-|-|-|
+| FtpTaskFileListing(Context,String, AsyncResponse) | |context, the path, a implementation of `AsyncResponse` wich will be executed onPreExecute() |  | Constructor |
+| doInBackground(Void... params) | String null |  |Initializes an instance of `FtpClient()` and uses its getFileList() method to retreive the files in `path`|  |
+| onPostExecute(String result) | void |  | if there where any data to retrieve = executest `asycRespons.hetOHDMFiles()` |  |
 
 ## FtpTaskFileDownloading
-Downloads files from FTP Remote Server
+Lists files hosted on the remote FTPServer.</br>
+Extends    : AsyncTask<RemoteFile, Integer, Long>
+See also   : FtpClient.downloadFile</br>
+
+### Methods 
+
+| Name | Returns | Parameters | Description | Notes |
+|-|-|-|-|-|
+| FtpTaskFileDownloading(Context,String) | |context, the path |  | Constructor |
+| doInBackground(Void... params) | String null |  |Initializes an instance of `FtpClient()` and uses its downloadFile(filename, path) method to downlaod the files |  |
+| onPostExecute(Long params) | void |  | just makes a `Toast` message |  |
 
 ## Variables
 Contains all needed information about the Server such as IP address, ports and (ftp) user ingerdients.
