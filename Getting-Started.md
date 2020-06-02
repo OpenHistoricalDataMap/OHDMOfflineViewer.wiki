@@ -1,4 +1,4 @@
-## If you just want to download and use the app on your smartphone or tablet
+## Prefed way: Deploy pre-compiled project
 1. Download the [latest version](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Download) of the app.
 2. 
 
