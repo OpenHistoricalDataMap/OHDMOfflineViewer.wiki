@@ -13,6 +13,6 @@ We created a [web service](https://github.com/OpenHistoricalDataMap/DowloadWebSe
 [Deployment and Installation](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Deployment-and-Installation)
 
 ### Documentation: <br/>
-* [Server Connection](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
-* [Map Dowload Framents](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
-
+* [ServerCommunication](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
+* [Map dowload framents](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
+* [FileStructure](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/FileStructure)
