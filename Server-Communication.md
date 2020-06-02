@@ -6,7 +6,7 @@ Wraps the Apache [FTPClient](https://commons.apache.org/proper/commons-net/apido
 
 ### Methods 
 
-| Name | Returns | Parameters | Description |  |
+| Name | Returns | Parameters | Description | Notes |
 |-|-|-|-|-|
 | connect() | 0 = success 1 = Server refused connection 2 = SocketException 3 = IOException |  | connects to the server sepecified in `Variables` |  |
 | isConnected() | `true` = connected `false` = not connected |  | returns if the instannce is connected |  |
