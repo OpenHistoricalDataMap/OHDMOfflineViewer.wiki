@@ -6,7 +6,7 @@ It also should be possible to request maps from every date and location which ar
 
 ## Reaching the goals
 We used [mapsforge's](https://github.com/mapsforge/mapsforge) MapView and its file format `.map` to render and display the maps.
-We created a [web service](https://github.com/OpenHistoricalDataMap/DowloadWebService) and used FTP adn HTTP for the download and request functionalities.
+We created a [web service](https://github.com/OpenHistoricalDataMap/DowloadWebService) and used SFTP and HTTP for the download and request functionalities.
 
 ## Index 
 ### Getting Started: <br/>
