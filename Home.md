@@ -20,4 +20,12 @@ We created a [web service](https://github.com/OpenHistoricalDataMap/DowloadWebSe
 
 * [ServerCommunication](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Server-Connection)
 
-* [FileStructure](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/File-Structure)
+* [Adapters](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Adapters)
+
+* [Model](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Model)
+
+* [Testing](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Testing)
+
+* [ViewModel](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/ViewModel)
+
+* [Views](https://github.com/OpenHistoricalDataMap/OHDMOfflineViewer/wiki/Views)
